@@ -4,6 +4,18 @@
 #include 'hbdll.ch'
 
 IMPORT static DebugMessageBox( hWnd, cMsg, cText, nFlags ) FROM user32.dll EXPORTED AS MessageBoxA
+// https://stackoverflow.com/questions/29493837/how-to-make-a-beep-sound-in-c-on-windows
+
+//#include <windows.h>
+
+/* Include one of these in a function */
+//MessageBeep(MB_OK);              /* play Windows default beep */
+//MessageBeep(MB_ICONINFORMATION); /* play asterisk sound */
+//MessageBeep(MB_ICONQUESTION);    /* play question sound */
+//MessageBeep(MB_ICONWARNING);     /* play warning sound */
+//IMPORT static MessageBeep( nFlags ) FROM user32.dll EXPORTED AS MessageBeepA
+
+//DECLARE DLL_TYPE_LONG MessageBeep( DLL_TYPE_LONG uType ) IN USER32.DLL
 
 // Function to convert any type to string.
 //  Правила перевода:
